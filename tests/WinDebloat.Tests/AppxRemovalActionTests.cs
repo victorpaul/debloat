@@ -36,6 +36,14 @@ public class AppxRemovalActionTests
     }
 
     [Fact]
+    public void Check_ignores_the_case_of_the_package_name()
+    {
+        var action = new AppxRemovalAction(inventory, runner, "clipchamp.clipchamp");
+
+        Assert.Equal(ActionState.NotApplied, action.Check().State);
+    }
+
+    [Fact]
     public void Check_reports_not_present_when_package_is_missing()
     {
         var action = new AppxRemovalAction(inventory, runner, "Microsoft.BingNews");

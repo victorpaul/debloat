@@ -2,6 +2,7 @@
 
 ## Build and test
 - `build.bat`: runs all tests, then publishes `publish\WinDebloat.exe` (Release, single file, needs .NET 10 Desktop Runtime). Stops if WinDebloat is running.
+- CI (`.github/workflows/build-and-release.yml`): on push to `main`, runs tests, builds, and creates release `v<Version>` if it does not exist. The version is `<Version>` in `src\WinDebloat\WinDebloat.csproj`: raise it to get a new release. Release notes = last commit message, with a note that it is not a prepared description.
 - The app needs admin rights (`requireAdministrator` in app.manifest).
 - The test project references the WPF app: needs `UseWPF`, `RuntimeIdentifier win-x64` and a `System.IO` using.
 - UI checks: UI Automation `Toggle` on a CheckBox does not run its Command. Use a real mouse click.
@@ -16,6 +17,16 @@
 - Restore point: once per session, before the first apply.
 - Auto start: checkbox. After a change it shows the real task state, so a failed change unchecks it.
 - Style: WPF Fluent theme (`ThemeMode="Light"`), font size 14. Own styles must use `BasedOn` the theme style.
+
+## Localisation
+- Languages: English (default and fallback), Ukrainian, Polish, Lithuanian.
+- Language list: top right, globe icon, each language written in its own language. The choice is saved in `C:\ProgramData\WinDebloat\language.txt`. Without a choice, the Windows display language is used, or English.
+- A new language rebuilds the window (texts are read once, when the window is built). The list is disabled while a tweak is changing or a check runs.
+- Texts: `src/WinDebloat/Localization/UiTexts*.resx` (window, log, dialogs) and `src/WinDebloat.Core/Localization/TweakTexts*.resx` (tweak names and descriptions, key `<tweak id>.Name` / `.Description`). XAML uses `{l:Text Key}`, code uses `Texts.Ui.Get/Format` or `LocalizedTexts.Tweaks`.
+- A new text needs all 4 languages: `TranslationTests` fails on a missing key or different `{0}` placeholders.
+- Stay in English on purpose: "What it changes" details, error messages from Windows tools, app (package) names, the restore point name.
+- Tests run in English (`EnglishTextsByDefault` module initializer), so they don't depend on the PC language.
+- Translations were written by Claude, not checked by native speakers.
 
 ## Removed features
 - Snapshots (before/after measurements): not needed.

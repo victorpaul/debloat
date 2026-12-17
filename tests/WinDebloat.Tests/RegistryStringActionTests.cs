@@ -53,6 +53,18 @@ public class RegistryStringActionTests : IDisposable
     }
 
     [Fact]
+    public void Applying_twice_keeps_the_original_backup()
+    {
+        registry.SetString(RegistryHive.LocalMachine, KeyPath, "Name", "0");
+
+        action.Apply();
+        action.Apply();
+        action.Undo();
+
+        Assert.Equal("0", registry.GetString(RegistryHive.LocalMachine, KeyPath, "Name"));
+    }
+
+    [Fact]
     public void Undo_without_backup_throws()
     {
         Assert.Throws<InvalidOperationException>(action.Undo);

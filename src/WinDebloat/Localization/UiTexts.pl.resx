@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="LogHeader" xml:space="preserve"><value>Dziennik</value></data>
+  <data name="TabTweaks" xml:space="preserve"><value>Ulepszenia</value></data>
+  <data name="CheckAgain" xml:space="preserve"><value>Sprawdź ponownie</value></data>
+  <data name="SelectARow" xml:space="preserve"><value>Wybierz wiersz, aby przeczytać, co robi.</value></data>
+  <data name="StatusLabel" xml:space="preserve"><value>Stan:</value></data>
+  <data name="CanBeUndoneLabel" xml:space="preserve"><value>Można wycofać:</value></data>
+  <data name="WhatItChanges" xml:space="preserve"><value>Co zmienia</value></data>
+  <data name="TabSettings" xml:space="preserve"><value>Ustawienia</value></data>
+  <data name="AutoStartHeader" xml:space="preserve"><value>Autostart</value></data>
+  <data name="AutoStartExplanation" xml:space="preserve"><value>Uruchamia WinDebloat 1 minutę po zalogowaniu. Sprawdza zastosowane ulepszenia i otwiera się tylko wtedy, gdy Windows przywrócił niektóre z nich.</value></data>
+  <data name="AutoStartCheckBox" xml:space="preserve"><value>Uruchamiaj WinDebloat po zalogowaniu</value></data>
+  <data name="SystemProtectionHeader" xml:space="preserve"><value>Ochrona systemu</value></data>
+  <data name="SystemProtectionExplanation" xml:space="preserve"><value>Punkty przywracania wymagają włączonej ochrony systemu na dysku Windows. Windows często ma ją domyślnie wyłączoną.</value></data>
+  <data name="TurnOnSystemProtection" xml:space="preserve"><value>Włącz ochronę systemu</value></data>
+  <data name="DataFolderHeader" xml:space="preserve"><value>Folder danych</value></data>
+  <data name="DataFolderExplanation" xml:space="preserve"><value>state.json przechowuje oryginalne wartości potrzebne do wycofania. Nie usuwaj go, gdy ulepszenia są zastosowane.</value></data>
+  <data name="GroupTelemetry" xml:space="preserve"><value>Telemetria</value></data>
+  <data name="GroupPopupsAndAds" xml:space="preserve"><value>Wyskakujące okna i reklamy</value></data>
+  <data name="GroupBloatware" xml:space="preserve"><value>Zbędne aplikacje</value></data>
+  <data name="GroupPerformance" xml:space="preserve"><value>Wydajność</value></data>
+  <data name="Yes" xml:space="preserve"><value>Tak</value></data>
+  <data name="No" xml:space="preserve"><value>Nie</value></data>
+  <data name="NotCheckedYet" xml:space="preserve"><value>Jeszcze nie sprawdzono.</value></data>
+  <data name="StateApplied" xml:space="preserve"><value>Zastosowano</value></data>
+  <data name="StatePartlyApplied" xml:space="preserve"><value>Częściowo zastosowano</value></data>
+  <data name="StateNotApplied" xml:space="preserve"><value>Nie zastosowano</value></data>
+  <data name="StateNotInstalled" xml:space="preserve"><value>Nie zainstalowano</value></data>
+  <data name="StateError" xml:space="preserve"><value>Błąd</value></data>
+  <data name="ButtonApply" xml:space="preserve"><value>Zastosuj</value></data>
+  <data name="ButtonApplying" xml:space="preserve"><value>Stosowanie...</value></data>
+  <data name="ButtonRollback" xml:space="preserve"><value>Wycofaj</value></data>
+  <data name="ButtonRollingBack" xml:space="preserve"><value>Wycofywanie...</value></data>
+  <data name="ButtonRemove" xml:space="preserve"><value>Usuń</value></data>
+  <data name="ButtonRemoving" xml:space="preserve"><value>Usuwanie...</value></data>
+  <data name="ButtonChecking" xml:space="preserve"><value>Sprawdzanie...</value></data>
+  <data name="StatusReady" xml:space="preserve"><value>Gotowe</value></data>
+  <data name="StatusCheckingTweaks" xml:space="preserve"><value>Sprawdzanie ulepszeń...</value></data>
+  <data name="StatusChangingAutoStart" xml:space="preserve"><value>Zmiana autostartu...</value></data>
+  <data name="StatusTurningOnSystemProtection" xml:space="preserve"><value>Włączanie ochrony systemu...</value></data>
+  <data name="StatusCreatingRestorePoint" xml:space="preserve"><value>Tworzenie punktu przywracania...</value></data>
+  <data name="LogChecked" xml:space="preserve"><value>Sprawdzono ulepszenia: {0}.</value></data>
+  <data name="LogAutoStartOn" xml:space="preserve"><value>Autostart jest włączony.</value></data>
+  <data name="LogAutoStartOff" xml:space="preserve"><value>Autostart jest wyłączony.</value></data>
+  <data name="Banner" xml:space="preserve"><value>Windows przywrócił ulepszenia ({0}): {1}. Kliknij „Zastosuj”, aby zastosować je ponownie.</value></data>
+  <data name="LogCancelled" xml:space="preserve"><value>Anulowano: {0}</value></data>
+  <data name="LogError" xml:space="preserve"><value>BŁĄD: {0}</value></data>
+  <data name="LogTweakError" xml:space="preserve"><value>BŁĄD „{0}”: {1}</value></data>
+  <data name="LogCheckError" xml:space="preserve"><value>BŁĄD sprawdzania „{0}”: {1}</value></data>
+  <data name="LogApplyOk" xml:space="preserve"><value>Zastosowano: {0}</value></data>
+  <data name="LogRollbackOk" xml:space="preserve"><value>Wycofano: {0}</value></data>
+  <data name="LogApplyError" xml:space="preserve"><value>BŁĄD zastosowania „{0}” - {1}: {2}</value></data>
+  <data name="LogRollbackError" xml:space="preserve"><value>BŁĄD wycofania „{0}” - {1}: {2}</value></data>
+  <data name="LogAutoStartError" xml:space="preserve"><value>BŁĄD autostartu: {0}</value></data>
+  <data name="LogSystemProtectionOn" xml:space="preserve"><value>Ochrona systemu jest włączona dla {0}</value></data>
+  <data name="LogSystemProtectionError" xml:space="preserve"><value>BŁĄD ochrony systemu: {0}</value></data>
+  <data name="LogRestorePointDone" xml:space="preserve"><value>Krok punktu przywracania zakończony.</value></data>
+  <data name="LogRestorePointError" xml:space="preserve"><value>BŁĄD punktu przywracania: {0}</value></data>
+  <data name="LogRestorePointTip" xml:space="preserve"><value>Wskazówka: karta „Ustawienia” &gt; „Włącz ochronę systemu” pozwala Windows tworzyć punkty przywracania.</value></data>
+  <data name="RemoveAppTitle" xml:space="preserve"><value>Usuń aplikację</value></data>
+  <data name="RemoveAppQuestion" xml:space="preserve"><value>„{0}” zostanie usunięta. Nie można tego tutaj cofnąć, ale aplikację można ponownie zainstalować ze sklepu Microsoft Store.
+
+Kontynuować?</value></data>
+  <data name="RestorePointFailedTitle" xml:space="preserve"><value>Nie udało się utworzyć punktu przywracania</value></data>
+  <data name="RestorePointFailedQuestion" xml:space="preserve"><value>Windows nie mógł utworzyć punktu przywracania:
+
+{0}
+
+Zmienić ustawienia mimo to?</value></data>
+</root>

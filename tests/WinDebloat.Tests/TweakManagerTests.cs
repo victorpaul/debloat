@@ -38,14 +38,16 @@ public class TweakManagerTests : IDisposable
     }
 
     [Fact]
-    public void Undo_forgets_the_tweak()
+    public void Undo_rolls_back_the_action_and_forgets_the_tweak()
     {
-        var tweak = TweakWith("a", new FakeAction(ActionState.NotApplied));
+        var action = new FakeAction(ActionState.NotApplied);
+        var tweak = TweakWith("a", action);
         var manager = new TweakManager([tweak], store);
         manager.Apply(tweak);
 
         manager.Undo(tweak);
 
+        Assert.Equal(ActionState.NotApplied, action.State);
         Assert.DoesNotContain("a", store.AppliedTweakIds);
     }
 

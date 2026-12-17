@@ -3,6 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:vm="clr-namespace:WinDebloat.ViewModels"
         xmlns:tweaks="clr-namespace:WinDebloat.Core.Tweaks;assembly=WinDebloat.Core"
+        xmlns:l="clr-namespace:WinDebloat.Localization"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DataContext="{d:DesignInstance vm:MainViewModel}"
@@ -56,7 +57,7 @@
             </StatusBarItem>
         </StatusBar>
 
-        <GroupBox DockPanel.Dock="Bottom" Header="Log" Height="160" Margin="12,0,12,6">
+        <GroupBox DockPanel.Dock="Bottom" Header="{l:Text LogHeader}" Height="160" Margin="12,0,12,6">
             <ListBox ItemsSource="{Binding Log}" FontFamily="Consolas" FontSize="12" BorderThickness="0">
                 <ListBox.ItemContainerStyle>
                     <Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
@@ -81,11 +82,12 @@
             <TextBlock Text="{Binding BannerText}" TextWrapping="Wrap" FontWeight="SemiBold" />
         </Border>
 
-        <TabControl Margin="12">
-            <TabItem Header="Tweaks">
+        <Grid Margin="12">
+        <TabControl>
+            <TabItem Header="{l:Text TabTweaks}">
                 <DockPanel Margin="4">
                     <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
-                        <Button Content="Check again" Command="{Binding RefreshCommand}" />
+                        <Button Content="{l:Text CheckAgain}" Command="{Binding RefreshCommand}" />
                     </StackPanel>
                     <Grid>
                         <Grid.ColumnDefinitions>
@@ -132,7 +134,7 @@
 
                         <Border Grid.Column="2" BorderBrush="#E0E0E0" BorderThickness="1" CornerRadius="8" Padding="18">
                             <Grid>
-                                <TextBlock Text="Select a row to read what it does." Foreground="Gray">
+                                <TextBlock Text="{l:Text SelectARow}" Foreground="Gray">
                                     <TextBlock.Style>
                                         <Style TargetType="TextBlock">
                                             <Setter Property="Visibility" Value="Collapsed" />
@@ -158,15 +160,15 @@
                                         <TextBlock Text="{Binding Name}" FontSize="20" FontWeight="SemiBold" TextWrapping="Wrap" />
                                         <TextBlock Text="{Binding GroupName}" Foreground="Gray" Margin="0,2,0,12" />
                                         <TextBlock Margin="0,0,0,4">
-                                            <Run Text="Status:" />
+                                            <Run Text="{l:Text StatusLabel}" />
                                             <Run Text="{Binding StateText, Mode=OneWay}" FontWeight="SemiBold" />
                                         </TextBlock>
                                         <TextBlock Margin="0,0,0,12">
-                                            <Run Text="Can be undone:" />
+                                            <Run Text="{l:Text CanBeUndoneLabel}" />
                                             <Run Text="{Binding UndoText, Mode=OneWay}" FontWeight="SemiBold" />
                                         </TextBlock>
                                         <TextBlock Text="{Binding Description}" TextWrapping="Wrap" FontSize="14" Margin="0,0,0,16" />
-                                        <TextBlock Text="What it changes" FontWeight="Bold" Margin="0,0,0,4" />
+                                        <TextBlock Text="{l:Text WhatItChanges}" FontWeight="Bold" Margin="0,0,0,4" />
                                         <TextBox Text="{Binding Details, Mode=OneWay}" IsReadOnly="True" BorderThickness="0" Background="Transparent"
                                                  FontFamily="Consolas" TextWrapping="Wrap" />
                                     </StackPanel>
@@ -177,26 +179,36 @@
                 </DockPanel>
             </TabItem>
 
-            <TabItem Header="Settings">
+            <TabItem Header="{l:Text TabSettings}">
                 <StackPanel Margin="12">
-                    <TextBlock FontWeight="Bold" Text="Auto start" Margin="0,0,0,4" />
+                    <TextBlock FontWeight="Bold" Text="{l:Text AutoStartHeader}" Margin="0,0,0,4" />
                     <TextBlock TextWrapping="Wrap" Margin="0,0,0,8"
-                               Text="Starts WinDebloat 1 minute after you sign in. It checks your applied tweaks and opens only if Windows changed some of them back." />
-                    <CheckBox Content="Start WinDebloat when I sign in"
+                               Text="{l:Text AutoStartExplanation}" />
+                    <CheckBox Content="{l:Text AutoStartCheckBox}"
                               IsChecked="{Binding StartupEnabled, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
                               Command="{Binding ApplyStartupSettingCommand}" />
-                    <TextBlock FontWeight="Bold" Text="System Protection" Margin="0,20,0,4" />
+                    <TextBlock FontWeight="Bold" Text="{l:Text SystemProtectionHeader}" Margin="0,20,0,4" />
                     <TextBlock TextWrapping="Wrap" Margin="0,0,0,8"
-                               Text="Restore points need System Protection on the Windows drive. Windows often has it off by default." />
+                               Text="{l:Text SystemProtectionExplanation}" />
                     <StackPanel Orientation="Horizontal">
-                        <Button Content="Turn on System Protection" Command="{Binding EnableSystemProtectionCommand}" />
+                        <Button Content="{l:Text TurnOnSystemProtection}" Command="{Binding EnableSystemProtectionCommand}" />
                     </StackPanel>
-                    <TextBlock FontWeight="Bold" Text="Data folder" Margin="0,20,0,4" />
+                    <TextBlock FontWeight="Bold" Text="{l:Text DataFolderHeader}" Margin="0,20,0,4" />
                     <TextBox Text="{Binding DataFolder, Mode=OneWay}" IsReadOnly="True" />
                     <TextBlock TextWrapping="Wrap" Margin="0,4,0,0" Foreground="Gray"
-                               Text="state.json holds the original values used by Undo. Don't delete it while tweaks are applied." />
+                               Text="{l:Text DataFolderExplanation}" />
                 </StackPanel>
             </TabItem>
         </TabControl>
+
+        <!-- Language list, top right. The globe lies over the list's left padding, so a click on it opens the list too. -->
+        <Grid HorizontalAlignment="Right" VerticalAlignment="Top">
+            <ComboBox ItemsSource="{Binding Languages}" SelectedItem="{Binding SelectedLanguage}" DisplayMemberPath="NativeName"
+                      IsEnabled="{Binding CanChangeLanguage}" MinWidth="160" Padding="36,5,8,5"
+                      AutomationProperties.Name="Language" />
+            <TextBlock Text="&#xE774;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="16"
+                       HorizontalAlignment="Left" VerticalAlignment="Center" Margin="12,0,0,0" IsHitTestVisible="False" />
+        </Grid>
+        </Grid>
     </DockPanel>
 </Window>

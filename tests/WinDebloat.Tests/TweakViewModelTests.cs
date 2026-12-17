@@ -84,4 +84,15 @@ public class TweakViewModelTests
 
         Assert.Equal("Removing...", row.ButtonText);
     }
+
+    [Fact]
+    public void Button_and_group_texts_follow_the_display_language()
+    {
+        using var language = new DisplayLanguage("pl-PL");
+
+        var row = RowWithState(TweakState.Applied);
+
+        Assert.Equal("Wycofaj", row.ButtonText);
+        Assert.Equal("Telemetria", row.GroupName);
+    }
 }

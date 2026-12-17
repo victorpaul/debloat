@@ -11,8 +11,14 @@ public sealed class FakeAction(ActionState state) : ITweakAction
 
     public ActionCheckResult Check() => new(State, "");
 
+    /// <summary>When set, Apply waits until the test sets this gate. Lets a test hold one apply in progress.</summary>
+    public ManualResetEventSlim? ApplyGate { get; set; }
+    public ManualResetEventSlim ApplyStarted { get; } = new();
+
     public void Apply()
     {
+        ApplyStarted.Set();
+        if (ApplyGate is not null && !ApplyGate.Wait(TimeSpan.FromSeconds(10))) throw new TimeoutException("Test never opened the apply gate.");
         if (ErrorOnApply is not null) throw ErrorOnApply;
         State = ActionState.Applied;
     }

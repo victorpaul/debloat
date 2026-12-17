@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="telemetry.policy.Name" xml:space="preserve"><value>Minimalūs diagnostikos duomenys</value></data>
+  <data name="telemetry.policy.Description" xml:space="preserve"><value>Nustato diagnostikos duomenų strategiją į žemiausią lygį ir išjungia atsiliepimų pranešimus. Windows Pro versijoje žemiausias taikomas lygis yra „Būtini“.</value></data>
+  <data name="telemetry.services.Name" xml:space="preserve"><value>Išjungti telemetrijos tarnybas</value></data>
+  <data name="telemetry.services.Description" xml:space="preserve"><value>Išjungia tarnybą „Connected User Experiences and Telemetry“ (DiagTrack) ir WAP tiesioginių pranešimų maršrutizavimo tarnybą.</value></data>
+  <data name="telemetry.tasks.Name" xml:space="preserve"><value>Išjungti suplanuotas telemetrijos užduotis</value></data>
+  <data name="telemetry.tasks.Description" xml:space="preserve"><value>Išjungia užduotis, kurios renka suderinamumo, naudojimo ir disko duomenis ir siunčia juos Microsoft.</value></data>
+  <data name="telemetry.advertising-id.Name" xml:space="preserve"><value>Išjungti reklamos ID</value></data>
+  <data name="telemetry.advertising-id.Description" xml:space="preserve"><value>Programos nebegali naudoti jūsų reklamos ID.</value></data>
+  <data name="telemetry.activity-history.Name" xml:space="preserve"><value>Išjungti veiklos istoriją</value></data>
+  <data name="telemetry.activity-history.Description" xml:space="preserve"><value>Windows nustoja rinkti ir siųsti informaciją apie naudojamas programas ir failus.</value></data>
+  <data name="telemetry.tailored-experiences.Name" xml:space="preserve"><value>Išjungti pritaikytas patirtis</value></data>
+  <data name="telemetry.tailored-experiences.Description" xml:space="preserve"><value>Microsoft nebenaudoja diagnostikos duomenų asmeniniams patarimams ir reklamai.</value></data>
+  <data name="telemetry.recall.Name" xml:space="preserve"><value>Išjungti Recall momentines kopijas</value></data>
+  <data name="telemetry.recall.Description" xml:space="preserve"><value>Windows Recall nebesaugo jūsų veiklos ekrano kopijų.</value></data>
+  <data name="telemetry.inking-typing.Name" xml:space="preserve"><value>Išjungti rašymo ranka ir spausdinimo duomenis</value></data>
+  <data name="telemetry.inking-typing.Description" xml:space="preserve"><value>Windows nustoja rinkti tai, ką rašote klaviatūra ir ranka, bei jūsų kontaktus atpažinimui gerinti.</value></data>
+  <data name="telemetry.online-speech.Name" xml:space="preserve"><value>Išjungti internetinį kalbos atpažinimą</value></data>
+  <data name="telemetry.online-speech.Description" xml:space="preserve"><value>Balso įvestis nebesiunčia jūsų balso Microsoft. Balso rašymas gali nustoti veikti.</value></data>
+  <data name="telemetry.app-launch-tracking.Name" xml:space="preserve"><value>Išjungti programų paleidimo sekimą</value></data>
+  <data name="telemetry.app-launch-tracking.Description" xml:space="preserve"><value>Windows nebeseka, kurias programas paleidžiate. Sąrašas „Dažniausiai naudojamos“ meniu Pradžia taps tuščias.</value></data>
+  <data name="telemetry.app-compat.Name" xml:space="preserve"><value>Išjungti programų telemetriją</value></data>
+  <data name="telemetry.app-compat.Description" xml:space="preserve"><value>Išjungia Application Impact Telemetry agentą, kuris praneša, kaip naudojamos programos.</value></data>
+  <data name="telemetry.edge.Name" xml:space="preserve"><value>Išjungti Edge diagnostikos duomenis</value></data>
+  <data name="telemetry.edge.Description" xml:space="preserve"><value>Edge nebesiunčia diagnostikos ir naršymo duomenų asmeninei reklamai. Edge rodo „Valdo jūsų organizacija“.</value></data>
+  <data name="telemetry.defender-samples.Name" xml:space="preserve"><value>Išjungti Defender pavyzdžių siuntimą</value></data>
+  <data name="telemetry.defender-samples.Description" xml:space="preserve"><value>Defender nebesiunčia jūsų failų Microsoft analizei. Apsauga veikia toliau.</value></data>
+  <data name="telemetry.powershell.Name" xml:space="preserve"><value>Išjungti PowerShell 7 telemetriją</value></data>
+  <data name="telemetry.powershell.Description" xml:space="preserve"><value>Nustato POWERSHELL_TELEMETRY_OPTOUT=1 visiems naudotojams. Įsigalioja atsijungus.</value></data>
+  <data name="telemetry.error-reporting.Name" xml:space="preserve"><value>Išjungti Windows klaidų ataskaitas</value></data>
+  <data name="telemetry.error-reporting.Description" xml:space="preserve"><value>Strigčių ataskaitos nebesiunčiamos Microsoft.</value></data>
+  <data name="ads.auto-install.Name" xml:space="preserve"><value>Sustabdyti automatinį programų diegimą</value></data>
+  <data name="ads.auto-install.Description" xml:space="preserve"><value>Windows nebediegia siūlomų ir remiamų programų savaime.</value></data>
+  <data name="ads.tips-suggestions.Name" xml:space="preserve"><value>Išjungti patarimus ir pasiūlymus</value></data>
+  <data name="ads.tips-suggestions.Description" xml:space="preserve"><value>Išjungia patarimus, pasveikinimo ekraną ir pasiūlymus meniu Pradžia ir Parametruose.</value></data>
+  <data name="ads.account-nags.Name" xml:space="preserve"><value>Sustabdyti Microsoft paskyros priminimus</value></data>
+  <data name="ads.account-nags.Description" xml:space="preserve"><value>Išjungia „Baikite nustatyti įrenginį“ ir prisijungimo priminimus meniu Pradžia ir Parametruose.</value></data>
+  <data name="ads.lock-screen.Name" xml:space="preserve"><value>Išjungti reklamą užrakinimo ekrane</value></data>
+  <data name="ads.lock-screen.Description" xml:space="preserve"><value>Išjungia Spotlight paveikslėlius, įdomius faktus ir patarimus užrakinimo ekrane.</value></data>
+  <data name="ads.start-recommendations.Name" xml:space="preserve"><value>Išjungti rekomendacijas meniu Pradžia</value></data>
+  <data name="ads.start-recommendations.Description" xml:space="preserve"><value>Paslepia rekomenduojamas programas ir svetaines meniu Pradžia.</value></data>
+  <data name="ads.web-search.Name" xml:space="preserve"><value>Išjungti Bing paieškoje meniu Pradžia</value></data>
+  <data name="ads.web-search.Description" xml:space="preserve"><value>Paieška meniu Pradžia rodo tik vietinius rezultatus.</value></data>
+  <data name="ads.widgets.Name" xml:space="preserve"><value>Išjungti valdiklius</value></data>
+  <data name="ads.widgets.Description" xml:space="preserve"><value>Pašalina valdiklių lentą ir naujienų srautą iš užduočių juostos.</value></data>
+  <data name="ads.copilot.Name" xml:space="preserve"><value>Išjungti Copilot</value></data>
+  <data name="ads.copilot.Description" xml:space="preserve"><value>Išjungia Windows Copilot ir paslepia jo mygtuką užduočių juostoje.</value></data>
+  <data name="ads.explorer-sync.Name" xml:space="preserve"><value>Išjungti reklamą failų naršyklėje</value></data>
+  <data name="ads.explorer-sync.Description" xml:space="preserve"><value>Paslepia OneDrive ir Microsoft 365 pasiūlymus failų naršyklėje.</value></data>
+  <data name="ads.onedrive.Name" xml:space="preserve"><value>Išjungti OneDrive</value></data>
+  <data name="ads.onedrive.Description" xml:space="preserve"><value>Blokuoja OneDrive sinchronizavimą ir prisijungimo raginimus. Failai, jau esantys OneDrive, lieka debesyje.</value></data>
+  <data name="perf.ultimate-power-plan.Name" xml:space="preserve"><value>Maitinimo planas „Didžiausias našumas“</value></data>
+  <data name="perf.ultimate-power-plan.Description" xml:space="preserve"><value>Sukuria ir įjungia planą „Didžiausias našumas“. Neveikiant naudoja daugiau energijos.</value></data>
+  <data name="perf.game-mode.Name" xml:space="preserve"><value>Įjungti žaidimo režimą</value></data>
+  <data name="perf.game-mode.Description" xml:space="preserve"><value>Windows teikia pirmenybę žaidimui, kurį žaidžiate.</value></data>
+  <data name="perf.gpu-scheduling.Name" xml:space="preserve"><value>Įjungti aparatinį GPU planavimą</value></data>
+  <data name="perf.gpu-scheduling.Description" xml:space="preserve"><value>Leidžia GPU pačiam valdyti savo atmintį. Reikia paleisti iš naujo. Reikia palaikomo GPU ir tvarkyklės.</value></data>
+  <data name="perf.game-dvr.Name" xml:space="preserve"><value>Išjungti žaidimų įrašymą fone</value></data>
+  <data name="perf.game-dvr.Description" xml:space="preserve"><value>Išjungia Game DVR, kuris fone įrašo žaidimą.</value></data>
+  <data name="perf.background-apps.Name" xml:space="preserve"><value>Išjungti Store programas fone</value></data>
+  <data name="perf.background-apps.Description" xml:space="preserve"><value>Store programos negali veikti fone. Tai neturi įtakos darbalaukio programoms.</value></data>
+  <data name="perf.search-indexing.Name" xml:space="preserve"><value>Išjungti paieškos indeksavimą</value></data>
+  <data name="perf.search-indexing.Description" xml:space="preserve"><value>Sustabdo Windows Search indeksavimą. Paieška meniu Pradžia ir failų naršyklėje veiks lėčiau.</value></data>
+  <data name="bloat.Description" xml:space="preserve"><value>Pašalina {0} visiems naudotojams. Jei reikia, įdiekite iš naujo iš Microsoft Store.</value></data>
+</root>

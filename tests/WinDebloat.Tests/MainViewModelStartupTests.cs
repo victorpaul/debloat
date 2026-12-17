@@ -5,6 +5,7 @@ using WinDebloat.Core.SystemAccess;
 using WinDebloat.Core.Tweaks;
 using WinDebloat.Core.Tweaks.Actions;
 using WinDebloat.Tests.Fakes;
+using WinDebloat.Localization;
 using WinDebloat.ViewModels;
 
 namespace WinDebloat.Tests;
@@ -23,6 +24,8 @@ public class MainViewModelStartupTests : IDisposable
             new AppxPackageInventory(runner),
             new RestorePointCreator(runner),
             new StartupTaskManager(runner, @"C:\App\WinDebloat.exe"),
+            new LanguageSettings(folder.File("language.txt")),
+            LanguageSettings.English,
             new AlwaysYesDialogs());
     }
 

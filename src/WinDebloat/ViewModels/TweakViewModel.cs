@@ -1,5 +1,6 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using WinDebloat.Core.Tweaks;
+using WinDebloat.Localization;
 
 namespace WinDebloat.ViewModels;
 
@@ -10,13 +11,13 @@ public sealed partial class TweakViewModel(Tweak tweak) : ObservableObject
     public string Description => Tweak.Description;
     public string GroupName => Tweak.Group switch
     {
-        TweakGroup.Telemetry => "Telemetry",
-        TweakGroup.PopupsAndAds => "Popups and ads",
-        TweakGroup.Bloatware => "Bloatware",
-        TweakGroup.Performance => "Performance",
+        TweakGroup.Telemetry => Texts.Ui.Get("GroupTelemetry"),
+        TweakGroup.PopupsAndAds => Texts.Ui.Get("GroupPopupsAndAds"),
+        TweakGroup.Bloatware => Texts.Ui.Get("GroupBloatware"),
+        TweakGroup.Performance => Texts.Ui.Get("GroupPerformance"),
         _ => Tweak.Group.ToString(),
     };
-    public string UndoText => Tweak.CanUndo ? "Yes" : "No";
+    public string UndoText => Texts.Ui.Get(Tweak.CanUndo ? "Yes" : "No");
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(StateText), nameof(ButtonText), nameof(CanClick))]
@@ -26,7 +27,7 @@ public sealed partial class TweakViewModel(Tweak tweak) : ObservableObject
     [NotifyPropertyChangedFor(nameof(ButtonText), nameof(CanClick))]
     private bool isWorking;
 
-    [ObservableProperty] private string details = "Not checked yet.";
+    [ObservableProperty] private string details = Texts.Ui.Get("NotCheckedYet");
 
     /// <summary>The direction of the running or next click: true applies the tweak, false undoes it.</summary>
     private bool workEnables;
@@ -37,11 +38,11 @@ public sealed partial class TweakViewModel(Tweak tweak) : ObservableObject
     public string StateText => State switch
     {
         null => "...",
-        TweakState.Applied => "Applied",
-        TweakState.PartlyApplied => "Partly applied",
-        TweakState.NotApplied => "Not applied",
-        TweakState.NotPresent => "Not installed",
-        TweakState.Error => "Error",
+        TweakState.Applied => Texts.Ui.Get("StateApplied"),
+        TweakState.PartlyApplied => Texts.Ui.Get("StatePartlyApplied"),
+        TweakState.NotApplied => Texts.Ui.Get("StateNotApplied"),
+        TweakState.NotPresent => Texts.Ui.Get("StateNotInstalled"),
+        TweakState.Error => Texts.Ui.Get("StateError"),
         _ => State.ToString()!,
     };
 
@@ -49,14 +50,14 @@ public sealed partial class TweakViewModel(Tweak tweak) : ObservableObject
     {
         get
         {
-            if (IsWorking) return workEnables ? (Tweak.CanUndo ? "Applying..." : "Removing...") : "Rolling back...";
-            return State switch
+            if (IsWorking) return Texts.Ui.Get(workEnables ? (Tweak.CanUndo ? "ButtonApplying" : "ButtonRemoving") : "ButtonRollingBack");
+            return Texts.Ui.Get(State switch
             {
-                null => "Checking...",
-                TweakState.NotPresent => "Not installed",
-                TweakState.Applied => "Rollback",
-                _ => Tweak.CanUndo ? "Apply" : "Remove",
-            };
+                null => "ButtonChecking",
+                TweakState.NotPresent => "StateNotInstalled",
+                TweakState.Applied => "ButtonRollback",
+                _ => Tweak.CanUndo ? "ButtonApply" : "ButtonRemove",
+            });
         }
     }
 

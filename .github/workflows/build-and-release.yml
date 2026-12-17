@@ -1,0 +1,55 @@
+name: Build and release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Run tests
+        run: dotnet test WinDebloat.slnx -c Release
+
+      - name: Build the app
+        run: dotnet publish src\WinDebloat\WinDebloat.csproj -c Release -o publish -p:PublishSingleFile=true --self-contained false
+
+      - name: Create release if this version has none
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $false
+          $version = dotnet msbuild src\WinDebloat\WinDebloat.csproj -getProperty:Version
+          $tag = "v$version"
+
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -eq 0) {
+              Write-Host "Release $tag already exists. Nothing to do."
+              exit 0
+          }
+
+          $commitMessage = git log -1 --format=%B
+          $notes = @(
+              "> **Note:** this text is the message of the last commit. It is not a prepared release description."
+              ""
+              "Commit: $env:GITHUB_SHA"
+              ""
+              $commitMessage
+          ) -join "`n"
+          Set-Content -Path release-notes.md -Value $notes -Encoding utf8
+
+          gh release create $tag publish\WinDebloat.exe --title "WinDebloat $version" --notes-file release-notes.md --target $env:GITHUB_SHA
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

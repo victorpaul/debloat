@@ -30,6 +30,8 @@ public class ScheduledTaskDisableActionTests : IDisposable
 
     private void TaskIsEnabled() => runner.RespondTo("/Query", new CommandResult(0, TaskXml("<StartWhenAvailable>true</StartWhenAvailable>"), ""));
 
+    private void TaskIsMissing() => runner.RespondTo("/Query", new CommandResult(1, "", "ERROR: The system cannot find the file specified."));
+
     private void TaskIsDisabled() => runner.RespondTo("/Query", new CommandResult(0, TaskXml("<Enabled>false</Enabled>"), ""));
 
     [Fact]
@@ -107,5 +109,20 @@ public class ScheduledTaskDisableActionTests : IDisposable
         action.Undo();
 
         Assert.DoesNotContain(runner.Calls, call => call.Contains("/Change"));
+    }
+
+    [Fact]
+    public void Undo_of_a_missing_task_forgets_its_backup_so_a_new_task_with_that_name_starts_clean()
+    {
+        TaskIsEnabled();
+        action.Apply();
+        TaskIsMissing();
+        action.Undo();
+        TaskIsDisabled();
+        action.Apply();
+
+        action.Undo();
+
+        Assert.DoesNotContain(runner.Calls, call => call.EndsWith("/Enable"));
     }
 }

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="LogHeader" xml:space="preserve"><value>Журнал</value></data>
+  <data name="TabTweaks" xml:space="preserve"><value>Твіки</value></data>
+  <data name="CheckAgain" xml:space="preserve"><value>Перевірити знову</value></data>
+  <data name="SelectARow" xml:space="preserve"><value>Виберіть рядок, щоб прочитати, що він робить.</value></data>
+  <data name="StatusLabel" xml:space="preserve"><value>Стан:</value></data>
+  <data name="CanBeUndoneLabel" xml:space="preserve"><value>Можна відкотити:</value></data>
+  <data name="WhatItChanges" xml:space="preserve"><value>Що змінюється</value></data>
+  <data name="TabSettings" xml:space="preserve"><value>Налаштування</value></data>
+  <data name="AutoStartHeader" xml:space="preserve"><value>Автозапуск</value></data>
+  <data name="AutoStartExplanation" xml:space="preserve"><value>Запускає WinDebloat через 1 хвилину після входу в систему. Програма перевіряє застосовані твіки й відкривається, лише якщо Windows повернула деякі з них назад.</value></data>
+  <data name="AutoStartCheckBox" xml:space="preserve"><value>Запускати WinDebloat під час входу в систему</value></data>
+  <data name="SystemProtectionHeader" xml:space="preserve"><value>Захист системи</value></data>
+  <data name="SystemProtectionExplanation" xml:space="preserve"><value>Для точок відновлення потрібен захист системи на диску Windows. У Windows він часто вимкнений за замовчуванням.</value></data>
+  <data name="TurnOnSystemProtection" xml:space="preserve"><value>Увімкнути захист системи</value></data>
+  <data name="DataFolderHeader" xml:space="preserve"><value>Папка даних</value></data>
+  <data name="DataFolderExplanation" xml:space="preserve"><value>state.json зберігає початкові значення для відкату. Не видаляйте його, поки твіки застосовані.</value></data>
+  <data name="GroupTelemetry" xml:space="preserve"><value>Телеметрія</value></data>
+  <data name="GroupPopupsAndAds" xml:space="preserve"><value>Спливаючі вікна та реклама</value></data>
+  <data name="GroupBloatware" xml:space="preserve"><value>Непотрібні програми</value></data>
+  <data name="GroupPerformance" xml:space="preserve"><value>Продуктивність</value></data>
+  <data name="Yes" xml:space="preserve"><value>Так</value></data>
+  <data name="No" xml:space="preserve"><value>Ні</value></data>
+  <data name="NotCheckedYet" xml:space="preserve"><value>Ще не перевірено.</value></data>
+  <data name="StateApplied" xml:space="preserve"><value>Застосовано</value></data>
+  <data name="StatePartlyApplied" xml:space="preserve"><value>Частково застосовано</value></data>
+  <data name="StateNotApplied" xml:space="preserve"><value>Не застосовано</value></data>
+  <data name="StateNotInstalled" xml:space="preserve"><value>Не встановлено</value></data>
+  <data name="StateError" xml:space="preserve"><value>Помилка</value></data>
+  <data name="ButtonApply" xml:space="preserve"><value>Застосувати</value></data>
+  <data name="ButtonApplying" xml:space="preserve"><value>Застосування...</value></data>
+  <data name="ButtonRollback" xml:space="preserve"><value>Відкотити</value></data>
+  <data name="ButtonRollingBack" xml:space="preserve"><value>Відкочування...</value></data>
+  <data name="ButtonRemove" xml:space="preserve"><value>Видалити</value></data>
+  <data name="ButtonRemoving" xml:space="preserve"><value>Видалення...</value></data>
+  <data name="ButtonChecking" xml:space="preserve"><value>Перевірка...</value></data>
+  <data name="StatusReady" xml:space="preserve"><value>Готово</value></data>
+  <data name="StatusCheckingTweaks" xml:space="preserve"><value>Перевірка твіків...</value></data>
+  <data name="StatusChangingAutoStart" xml:space="preserve"><value>Зміна автозапуску...</value></data>
+  <data name="StatusTurningOnSystemProtection" xml:space="preserve"><value>Увімкнення захисту системи...</value></data>
+  <data name="StatusCreatingRestorePoint" xml:space="preserve"><value>Створення точки відновлення...</value></data>
+  <data name="LogChecked" xml:space="preserve"><value>Перевірено твіків: {0}.</value></data>
+  <data name="LogAutoStartOn" xml:space="preserve"><value>Автозапуск увімкнено.</value></data>
+  <data name="LogAutoStartOff" xml:space="preserve"><value>Автозапуск вимкнено.</value></data>
+  <data name="Banner" xml:space="preserve"><value>Windows повернула назад твіки ({0}): {1}. Натисніть «Застосувати», щоб застосувати їх знову.</value></data>
+  <data name="LogCancelled" xml:space="preserve"><value>Скасовано: {0}</value></data>
+  <data name="LogError" xml:space="preserve"><value>ПОМИЛКА: {0}</value></data>
+  <data name="LogTweakError" xml:space="preserve"><value>ПОМИЛКА «{0}»: {1}</value></data>
+  <data name="LogCheckError" xml:space="preserve"><value>ПОМИЛКА перевірки «{0}»: {1}</value></data>
+  <data name="LogApplyOk" xml:space="preserve"><value>Застосовано: {0}</value></data>
+  <data name="LogRollbackOk" xml:space="preserve"><value>Відкочено: {0}</value></data>
+  <data name="LogApplyError" xml:space="preserve"><value>ПОМИЛКА застосування «{0}» - {1}: {2}</value></data>
+  <data name="LogRollbackError" xml:space="preserve"><value>ПОМИЛКА відкату «{0}» - {1}: {2}</value></data>
+  <data name="LogAutoStartError" xml:space="preserve"><value>ПОМИЛКА автозапуску: {0}</value></data>
+  <data name="LogSystemProtectionOn" xml:space="preserve"><value>Захист системи увімкнено для {0}</value></data>
+  <data name="LogSystemProtectionError" xml:space="preserve"><value>ПОМИЛКА захисту системи: {0}</value></data>
+  <data name="LogRestorePointDone" xml:space="preserve"><value>Крок точки відновлення завершено.</value></data>
+  <data name="LogRestorePointError" xml:space="preserve"><value>ПОМИЛКА точки відновлення: {0}</value></data>
+  <data name="LogRestorePointTip" xml:space="preserve"><value>Порада: вкладка «Налаштування» &gt; «Увімкнути захист системи» дозволяє Windows створювати точки відновлення.</value></data>
+  <data name="RemoveAppTitle" xml:space="preserve"><value>Видалити програму</value></data>
+  <data name="RemoveAppQuestion" xml:space="preserve"><value>«{0}» буде видалено. Тут це не можна скасувати, але програму можна знову встановити з Microsoft Store.
+
+Продовжити?</value></data>
+  <data name="RestorePointFailedTitle" xml:space="preserve"><value>Не вдалося створити точку відновлення</value></data>
+  <data name="RestorePointFailedQuestion" xml:space="preserve"><value>Windows не вдалося створити точку відновлення:
+
+{0}
+
+Все одно змінити налаштування?</value></data>
+</root>

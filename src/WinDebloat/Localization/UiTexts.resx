@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="LogHeader" xml:space="preserve"><value>Log</value></data>
+  <data name="TabTweaks" xml:space="preserve"><value>Tweaks</value></data>
+  <data name="CheckAgain" xml:space="preserve"><value>Check again</value></data>
+  <data name="SelectARow" xml:space="preserve"><value>Select a row to read what it does.</value></data>
+  <data name="StatusLabel" xml:space="preserve"><value>Status:</value></data>
+  <data name="CanBeUndoneLabel" xml:space="preserve"><value>Can be undone:</value></data>
+  <data name="WhatItChanges" xml:space="preserve"><value>What it changes</value></data>
+  <data name="TabSettings" xml:space="preserve"><value>Settings</value></data>
+  <data name="AutoStartHeader" xml:space="preserve"><value>Auto start</value></data>
+  <data name="AutoStartExplanation" xml:space="preserve"><value>Starts WinDebloat 1 minute after you sign in. It checks your applied tweaks and opens only if Windows changed some of them back.</value></data>
+  <data name="AutoStartCheckBox" xml:space="preserve"><value>Start WinDebloat when I sign in</value></data>
+  <data name="SystemProtectionHeader" xml:space="preserve"><value>System Protection</value></data>
+  <data name="SystemProtectionExplanation" xml:space="preserve"><value>Restore points need System Protection on the Windows drive. Windows often has it off by default.</value></data>
+  <data name="TurnOnSystemProtection" xml:space="preserve"><value>Turn on System Protection</value></data>
+  <data name="DataFolderHeader" xml:space="preserve"><value>Data folder</value></data>
+  <data name="DataFolderExplanation" xml:space="preserve"><value>state.json holds the original values used by Rollback. Don't delete it while tweaks are applied.</value></data>
+  <data name="GroupTelemetry" xml:space="preserve"><value>Telemetry</value></data>
+  <data name="GroupPopupsAndAds" xml:space="preserve"><value>Popups and ads</value></data>
+  <data name="GroupBloatware" xml:space="preserve"><value>Bloatware</value></data>
+  <data name="GroupPerformance" xml:space="preserve"><value>Performance</value></data>
+  <data name="Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="No" xml:space="preserve"><value>No</value></data>
+  <data name="NotCheckedYet" xml:space="preserve"><value>Not checked yet.</value></data>
+  <data name="StateApplied" xml:space="preserve"><value>Applied</value></data>
+  <data name="StatePartlyApplied" xml:space="preserve"><value>Partly applied</value></data>
+  <data name="StateNotApplied" xml:space="preserve"><value>Not applied</value></data>
+  <data name="StateNotInstalled" xml:space="preserve"><value>Not installed</value></data>
+  <data name="StateError" xml:space="preserve"><value>Error</value></data>
+  <data name="ButtonApply" xml:space="preserve"><value>Apply</value></data>
+  <data name="ButtonApplying" xml:space="preserve"><value>Applying...</value></data>
+  <data name="ButtonRollback" xml:space="preserve"><value>Rollback</value></data>
+  <data name="ButtonRollingBack" xml:space="preserve"><value>Rolling back...</value></data>
+  <data name="ButtonRemove" xml:space="preserve"><value>Remove</value></data>
+  <data name="ButtonRemoving" xml:space="preserve"><value>Removing...</value></data>
+  <data name="ButtonChecking" xml:space="preserve"><value>Checking...</value></data>
+  <data name="StatusReady" xml:space="preserve"><value>Ready</value></data>
+  <data name="StatusCheckingTweaks" xml:space="preserve"><value>Checking tweaks...</value></data>
+  <data name="StatusChangingAutoStart" xml:space="preserve"><value>Changing auto start...</value></data>
+  <data name="StatusTurningOnSystemProtection" xml:space="preserve"><value>Turning on System Protection...</value></data>
+  <data name="StatusCreatingRestorePoint" xml:space="preserve"><value>Creating a restore point...</value></data>
+  <data name="LogChecked" xml:space="preserve"><value>Checked {0} tweaks.</value></data>
+  <data name="LogAutoStartOn" xml:space="preserve"><value>Auto start is on.</value></data>
+  <data name="LogAutoStartOff" xml:space="preserve"><value>Auto start is off.</value></data>
+  <data name="Banner" xml:space="preserve"><value>Windows changed back {0} tweak(s): {1}. Click 'Apply' on them to apply them again.</value></data>
+  <data name="LogCancelled" xml:space="preserve"><value>Cancelled: {0}</value></data>
+  <data name="LogError" xml:space="preserve"><value>ERROR: {0}</value></data>
+  <data name="LogTweakError" xml:space="preserve"><value>ERROR '{0}': {1}</value></data>
+  <data name="LogCheckError" xml:space="preserve"><value>ERROR checking '{0}': {1}</value></data>
+  <data name="LogApplyOk" xml:space="preserve"><value>Apply OK: {0}</value></data>
+  <data name="LogRollbackOk" xml:space="preserve"><value>Rollback OK: {0}</value></data>
+  <data name="LogApplyError" xml:space="preserve"><value>ERROR Apply '{0}' - {1}: {2}</value></data>
+  <data name="LogRollbackError" xml:space="preserve"><value>ERROR Rollback '{0}' - {1}: {2}</value></data>
+  <data name="LogAutoStartError" xml:space="preserve"><value>ERROR auto start: {0}</value></data>
+  <data name="LogSystemProtectionOn" xml:space="preserve"><value>System Protection is on for {0}</value></data>
+  <data name="LogSystemProtectionError" xml:space="preserve"><value>ERROR System Protection: {0}</value></data>
+  <data name="LogRestorePointDone" xml:space="preserve"><value>Restore point step finished.</value></data>
+  <data name="LogRestorePointError" xml:space="preserve"><value>ERROR restore point: {0}</value></data>
+  <data name="LogRestorePointTip" xml:space="preserve"><value>Tip: Settings tab &gt; 'Turn on System Protection' lets Windows create restore points.</value></data>
+  <data name="RemoveAppTitle" xml:space="preserve"><value>Remove app</value></data>
+  <data name="RemoveAppQuestion" xml:space="preserve"><value>'{0}' will be removed. This can't be undone here; you can reinstall it from the Microsoft Store.
+
+Continue?</value></data>
+  <data name="RestorePointFailedTitle" xml:space="preserve"><value>Restore point failed</value></data>
+  <data name="RestorePointFailedQuestion" xml:space="preserve"><value>Windows could not create a restore point:
+
+{0}
+
+Change settings anyway?</value></data>
+</root>

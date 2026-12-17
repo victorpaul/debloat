@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="telemetry.policy.Name" xml:space="preserve"><value>Мінімум діагностичних даних</value></data>
+  <data name="telemetry.policy.Description" xml:space="preserve"><value>Встановлює політику діагностичних даних на найнижчий рівень і вимикає запити на відгуки. У Windows Pro найнижчий рівень, який діє, — «Обов'язкові».</value></data>
+  <data name="telemetry.services.Name" xml:space="preserve"><value>Вимкнути служби телеметрії</value></data>
+  <data name="telemetry.services.Description" xml:space="preserve"><value>Вимикає службу «Connected User Experiences and Telemetry» (DiagTrack) і службу маршрутизації push-повідомлень WAP.</value></data>
+  <data name="telemetry.tasks.Name" xml:space="preserve"><value>Вимкнути заплановані завдання телеметрії</value></data>
+  <data name="telemetry.tasks.Description" xml:space="preserve"><value>Вимикає завдання, які збирають дані про сумісність, використання та диски й надсилають їх до Microsoft.</value></data>
+  <data name="telemetry.advertising-id.Name" xml:space="preserve"><value>Вимкнути рекламний ідентифікатор</value></data>
+  <data name="telemetry.advertising-id.Description" xml:space="preserve"><value>Програми більше не можуть використовувати ваш рекламний ідентифікатор.</value></data>
+  <data name="telemetry.activity-history.Name" xml:space="preserve"><value>Вимкнути журнал дій</value></data>
+  <data name="telemetry.activity-history.Description" xml:space="preserve"><value>Windows більше не збирає й не надсилає дані про програми та файли, якими ви користуєтеся.</value></data>
+  <data name="telemetry.tailored-experiences.Name" xml:space="preserve"><value>Вимкнути персоналізовані можливості</value></data>
+  <data name="telemetry.tailored-experiences.Description" xml:space="preserve"><value>Microsoft більше не використовує діагностичні дані для персональних порад і реклами.</value></data>
+  <data name="telemetry.recall.Name" xml:space="preserve"><value>Вимкнути знімки Recall</value></data>
+  <data name="telemetry.recall.Description" xml:space="preserve"><value>Windows Recall більше не зберігає знімки екрана з вашими діями.</value></data>
+  <data name="telemetry.inking-typing.Name" xml:space="preserve"><value>Вимкнути дані рукописного введення та набору</value></data>
+  <data name="telemetry.inking-typing.Description" xml:space="preserve"><value>Windows більше не збирає те, що ви набираєте та пишете від руки, а також ваші контакти, для покращення розпізнавання.</value></data>
+  <data name="telemetry.online-speech.Name" xml:space="preserve"><value>Вимкнути онлайн-розпізнавання мовлення</value></data>
+  <data name="telemetry.online-speech.Description" xml:space="preserve"><value>Голосове введення більше не надсилає ваш голос до Microsoft. Голосовий набір може перестати працювати.</value></data>
+  <data name="telemetry.app-launch-tracking.Name" xml:space="preserve"><value>Вимкнути відстеження запуску програм</value></data>
+  <data name="telemetry.app-launch-tracking.Description" xml:space="preserve"><value>Windows більше не відстежує, які програми ви запускаєте. Список «Найуживаніші» в меню «Пуск» стане порожнім.</value></data>
+  <data name="telemetry.app-compat.Name" xml:space="preserve"><value>Вимкнути телеметрію програм</value></data>
+  <data name="telemetry.app-compat.Description" xml:space="preserve"><value>Вимикає агент Application Impact Telemetry, який повідомляє, як використовуються програми.</value></data>
+  <data name="telemetry.edge.Name" xml:space="preserve"><value>Вимкнути діагностичні дані Edge</value></data>
+  <data name="telemetry.edge.Description" xml:space="preserve"><value>Edge більше не надсилає діагностичні дані та дані перегляду для персональної реклами. Edge показуватиме «Керується вашою організацією».</value></data>
+  <data name="telemetry.defender-samples.Name" xml:space="preserve"><value>Вимкнути надсилання зразків Defender</value></data>
+  <data name="telemetry.defender-samples.Description" xml:space="preserve"><value>Defender більше не надсилає ваші файли до Microsoft для аналізу. Захист і далі працює.</value></data>
+  <data name="telemetry.powershell.Name" xml:space="preserve"><value>Вимкнути телеметрію PowerShell 7</value></data>
+  <data name="telemetry.powershell.Description" xml:space="preserve"><value>Встановлює POWERSHELL_TELEMETRY_OPTOUT=1 для всіх користувачів. Діє після виходу із системи.</value></data>
+  <data name="telemetry.error-reporting.Name" xml:space="preserve"><value>Вимкнути звіти про помилки Windows</value></data>
+  <data name="telemetry.error-reporting.Description" xml:space="preserve"><value>Звіти про збої більше не надсилаються до Microsoft.</value></data>
+  <data name="ads.auto-install.Name" xml:space="preserve"><value>Зупинити автоматичне встановлення програм</value></data>
+  <data name="ads.auto-install.Description" xml:space="preserve"><value>Windows більше не встановлює сама рекомендовані та спонсоровані програми.</value></data>
+  <data name="ads.tips-suggestions.Name" xml:space="preserve"><value>Вимкнути поради та пропозиції</value></data>
+  <data name="ads.tips-suggestions.Description" xml:space="preserve"><value>Вимикає поради, екран привітання та пропозиції в меню «Пуск» і в «Параметрах».</value></data>
+  <data name="ads.account-nags.Name" xml:space="preserve"><value>Зупинити нагадування про обліковий запис Microsoft</value></data>
+  <data name="ads.account-nags.Description" xml:space="preserve"><value>Вимикає «Завершіть налаштування пристрою» та нагадування про вхід у меню «Пуск» і в «Параметрах».</value></data>
+  <data name="ads.lock-screen.Name" xml:space="preserve"><value>Вимкнути рекламу на екрані блокування</value></data>
+  <data name="ads.lock-screen.Description" xml:space="preserve"><value>Вимикає зображення Spotlight, цікаві факти й поради на екрані блокування.</value></data>
+  <data name="ads.start-recommendations.Name" xml:space="preserve"><value>Вимкнути рекомендації в меню «Пуск»</value></data>
+  <data name="ads.start-recommendations.Description" xml:space="preserve"><value>Приховує рекомендовані програми та вебсайти в меню «Пуск».</value></data>
+  <data name="ads.web-search.Name" xml:space="preserve"><value>Вимкнути Bing у пошуку меню «Пуск»</value></data>
+  <data name="ads.web-search.Description" xml:space="preserve"><value>Пошук у меню «Пуск» показує лише локальні результати.</value></data>
+  <data name="ads.widgets.Name" xml:space="preserve"><value>Вимкнути віджети</value></data>
+  <data name="ads.widgets.Description" xml:space="preserve"><value>Прибирає дошку віджетів і стрічку новин з панелі завдань.</value></data>
+  <data name="ads.copilot.Name" xml:space="preserve"><value>Вимкнути Copilot</value></data>
+  <data name="ads.copilot.Description" xml:space="preserve"><value>Вимикає Windows Copilot і приховує його кнопку на панелі завдань.</value></data>
+  <data name="ads.explorer-sync.Name" xml:space="preserve"><value>Вимкнути рекламу в Провіднику</value></data>
+  <data name="ads.explorer-sync.Description" xml:space="preserve"><value>Приховує пропозиції OneDrive і Microsoft 365 у Провіднику.</value></data>
+  <data name="ads.onedrive.Name" xml:space="preserve"><value>Вимкнути OneDrive</value></data>
+  <data name="ads.onedrive.Description" xml:space="preserve"><value>Блокує синхронізацію OneDrive і запити на вхід. Файли, які вже є в OneDrive, залишаються в хмарі.</value></data>
+  <data name="perf.ultimate-power-plan.Name" xml:space="preserve"><value>Схема живлення «Максимальна продуктивність»</value></data>
+  <data name="perf.ultimate-power-plan.Description" xml:space="preserve"><value>Створює та вмикає схему «Максимальна продуктивність». У простої споживає більше енергії.</value></data>
+  <data name="perf.game-mode.Name" xml:space="preserve"><value>Увімкнути ігровий режим</value></data>
+  <data name="perf.game-mode.Description" xml:space="preserve"><value>Windows надає пріоритет грі, у яку ви граєте.</value></data>
+  <data name="perf.gpu-scheduling.Name" xml:space="preserve"><value>Увімкнути апаратне планування GPU</value></data>
+  <data name="perf.gpu-scheduling.Description" xml:space="preserve"><value>Дозволяє GPU самостійно керувати своєю пам'яттю. Потрібен перезапуск. Потрібні сумісні GPU та драйвер.</value></data>
+  <data name="perf.game-dvr.Name" xml:space="preserve"><value>Вимкнути фоновий запис ігор</value></data>
+  <data name="perf.game-dvr.Description" xml:space="preserve"><value>Вимикає Game DVR, який записує ігровий процес у фоні.</value></data>
+  <data name="perf.background-apps.Name" xml:space="preserve"><value>Вимкнути фонову роботу програм зі Store</value></data>
+  <data name="perf.background-apps.Description" xml:space="preserve"><value>Програми зі Store не можуть працювати у фоні. Це не стосується звичайних програм.</value></data>
+  <data name="perf.search-indexing.Name" xml:space="preserve"><value>Вимкнути індексування пошуку</value></data>
+  <data name="perf.search-indexing.Description" xml:space="preserve"><value>Зупиняє індексатор Windows Search. Пошук у меню «Пуск» і в Провіднику стане повільнішим.</value></data>
+  <data name="bloat.Description" xml:space="preserve"><value>Видаляє {0} для всіх користувачів. За потреби встановіть знову з Microsoft Store.</value></data>
+</root>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="telemetry.policy.Name" xml:space="preserve"><value>Minimum danych diagnostycznych</value></data>
+  <data name="telemetry.policy.Description" xml:space="preserve"><value>Ustawia zasady danych diagnostycznych na najniższy poziom i wyłącza powiadomienia o opiniach. W Windows Pro najniższy obsługiwany poziom to „Wymagane”.</value></data>
+  <data name="telemetry.services.Name" xml:space="preserve"><value>Wyłącz usługi telemetrii</value></data>
+  <data name="telemetry.services.Description" xml:space="preserve"><value>Wyłącza usługę „Connected User Experiences and Telemetry” (DiagTrack) oraz usługę routingu wiadomości push WAP.</value></data>
+  <data name="telemetry.tasks.Name" xml:space="preserve"><value>Wyłącz zaplanowane zadania telemetrii</value></data>
+  <data name="telemetry.tasks.Description" xml:space="preserve"><value>Wyłącza zadania, które zbierają dane o zgodności, użyciu i dyskach oraz wysyłają je do Microsoft.</value></data>
+  <data name="telemetry.advertising-id.Name" xml:space="preserve"><value>Wyłącz identyfikator reklamowy</value></data>
+  <data name="telemetry.advertising-id.Description" xml:space="preserve"><value>Aplikacje nie mogą już używać Twojego identyfikatora reklamowego.</value></data>
+  <data name="telemetry.activity-history.Name" xml:space="preserve"><value>Wyłącz historię aktywności</value></data>
+  <data name="telemetry.activity-history.Description" xml:space="preserve"><value>Windows przestaje zbierać i wysyłać informacje o używanych aplikacjach i plikach.</value></data>
+  <data name="telemetry.tailored-experiences.Name" xml:space="preserve"><value>Wyłącz dostosowane środowiska</value></data>
+  <data name="telemetry.tailored-experiences.Description" xml:space="preserve"><value>Microsoft przestaje używać danych diagnostycznych do osobistych porad i reklam.</value></data>
+  <data name="telemetry.recall.Name" xml:space="preserve"><value>Wyłącz migawki funkcji Recall</value></data>
+  <data name="telemetry.recall.Description" xml:space="preserve"><value>Windows Recall przestaje zapisywać zrzuty ekranu z Twoją aktywnością.</value></data>
+  <data name="telemetry.inking-typing.Name" xml:space="preserve"><value>Wyłącz dane pisma odręcznego i pisania</value></data>
+  <data name="telemetry.inking-typing.Description" xml:space="preserve"><value>Windows przestaje zbierać to, co piszesz na klawiaturze i odręcznie, oraz Twoje kontakty w celu ulepszania rozpoznawania.</value></data>
+  <data name="telemetry.online-speech.Name" xml:space="preserve"><value>Wyłącz rozpoznawanie mowy online</value></data>
+  <data name="telemetry.online-speech.Description" xml:space="preserve"><value>Wprowadzanie głosowe nie wysyła już Twojego głosu do Microsoft. Pisanie głosowe może przestać działać.</value></data>
+  <data name="telemetry.app-launch-tracking.Name" xml:space="preserve"><value>Wyłącz śledzenie uruchamiania aplikacji</value></data>
+  <data name="telemetry.app-launch-tracking.Description" xml:space="preserve"><value>Windows przestaje śledzić, które aplikacje uruchamiasz. Lista „Najczęściej używane” w menu Start będzie pusta.</value></data>
+  <data name="telemetry.app-compat.Name" xml:space="preserve"><value>Wyłącz telemetrię aplikacji</value></data>
+  <data name="telemetry.app-compat.Description" xml:space="preserve"><value>Wyłącza agenta Application Impact Telemetry, który raportuje sposób używania aplikacji.</value></data>
+  <data name="telemetry.edge.Name" xml:space="preserve"><value>Wyłącz dane diagnostyczne Edge</value></data>
+  <data name="telemetry.edge.Description" xml:space="preserve"><value>Edge przestaje wysyłać dane diagnostyczne i dane przeglądania do reklam osobistych. Edge pokazuje „Zarządzane przez Twoją organizację”.</value></data>
+  <data name="telemetry.defender-samples.Name" xml:space="preserve"><value>Wyłącz przesyłanie próbek przez Defender</value></data>
+  <data name="telemetry.defender-samples.Description" xml:space="preserve"><value>Defender nie wysyła już Twoich plików do Microsoft do analizy. Ochrona nadal działa.</value></data>
+  <data name="telemetry.powershell.Name" xml:space="preserve"><value>Wyłącz telemetrię PowerShell 7</value></data>
+  <data name="telemetry.powershell.Description" xml:space="preserve"><value>Ustawia POWERSHELL_TELEMETRY_OPTOUT=1 dla wszystkich użytkowników. Działa po wylogowaniu.</value></data>
+  <data name="telemetry.error-reporting.Name" xml:space="preserve"><value>Wyłącz raportowanie błędów systemu Windows</value></data>
+  <data name="telemetry.error-reporting.Description" xml:space="preserve"><value>Raporty o awariach nie są już wysyłane do Microsoft.</value></data>
+  <data name="ads.auto-install.Name" xml:space="preserve"><value>Zatrzymaj automatyczne instalowanie aplikacji</value></data>
+  <data name="ads.auto-install.Description" xml:space="preserve"><value>Windows przestaje samodzielnie instalować sugerowane i sponsorowane aplikacje.</value></data>
+  <data name="ads.tips-suggestions.Name" xml:space="preserve"><value>Wyłącz porady i sugestie</value></data>
+  <data name="ads.tips-suggestions.Description" xml:space="preserve"><value>Wyłącza porady, ekran powitalny oraz sugestie w menu Start i Ustawieniach.</value></data>
+  <data name="ads.account-nags.Name" xml:space="preserve"><value>Zatrzymaj przypomnienia o koncie Microsoft</value></data>
+  <data name="ads.account-nags.Description" xml:space="preserve"><value>Wyłącza „Dokończ konfigurowanie urządzenia” oraz przypomnienia o logowaniu w menu Start i Ustawieniach.</value></data>
+  <data name="ads.lock-screen.Name" xml:space="preserve"><value>Wyłącz reklamy na ekranie blokady</value></data>
+  <data name="ads.lock-screen.Description" xml:space="preserve"><value>Wyłącza obrazy Spotlight, ciekawostki i porady na ekranie blokady.</value></data>
+  <data name="ads.start-recommendations.Name" xml:space="preserve"><value>Wyłącz rekomendacje w menu Start</value></data>
+  <data name="ads.start-recommendations.Description" xml:space="preserve"><value>Ukrywa polecane aplikacje i witryny w menu Start.</value></data>
+  <data name="ads.web-search.Name" xml:space="preserve"><value>Wyłącz Bing w wyszukiwaniu menu Start</value></data>
+  <data name="ads.web-search.Description" xml:space="preserve"><value>Wyszukiwanie w menu Start pokazuje tylko wyniki lokalne.</value></data>
+  <data name="ads.widgets.Name" xml:space="preserve"><value>Wyłącz widżety</value></data>
+  <data name="ads.widgets.Description" xml:space="preserve"><value>Usuwa tablicę widżetów i kanał wiadomości z paska zadań.</value></data>
+  <data name="ads.copilot.Name" xml:space="preserve"><value>Wyłącz Copilot</value></data>
+  <data name="ads.copilot.Description" xml:space="preserve"><value>Wyłącza Windows Copilot i ukrywa jego przycisk na pasku zadań.</value></data>
+  <data name="ads.explorer-sync.Name" xml:space="preserve"><value>Wyłącz reklamy w Eksploratorze plików</value></data>
+  <data name="ads.explorer-sync.Description" xml:space="preserve"><value>Ukrywa sugestie OneDrive i Microsoft 365 w Eksploratorze plików.</value></data>
+  <data name="ads.onedrive.Name" xml:space="preserve"><value>Wyłącz OneDrive</value></data>
+  <data name="ads.onedrive.Description" xml:space="preserve"><value>Blokuje synchronizację OneDrive i monity o zalogowanie. Pliki, które już są w OneDrive, pozostają w chmurze.</value></data>
+  <data name="perf.ultimate-power-plan.Name" xml:space="preserve"><value>Plan zasilania Najwyższa wydajność</value></data>
+  <data name="perf.ultimate-power-plan.Description" xml:space="preserve"><value>Tworzy i aktywuje plan Najwyższa wydajność. Zużywa więcej energii w stanie bezczynności.</value></data>
+  <data name="perf.game-mode.Name" xml:space="preserve"><value>Włącz tryb gry</value></data>
+  <data name="perf.game-mode.Description" xml:space="preserve"><value>Windows nadaje priorytet grze, w którą grasz.</value></data>
+  <data name="perf.gpu-scheduling.Name" xml:space="preserve"><value>Włącz sprzętowe planowanie GPU</value></data>
+  <data name="perf.gpu-scheduling.Description" xml:space="preserve"><value>Pozwala GPU samodzielnie zarządzać swoją pamięcią. Wymaga ponownego uruchomienia. Wymaga obsługiwanego GPU i sterownika.</value></data>
+  <data name="perf.game-dvr.Name" xml:space="preserve"><value>Wyłącz nagrywanie gier w tle</value></data>
+  <data name="perf.game-dvr.Description" xml:space="preserve"><value>Wyłącza Game DVR, który nagrywa rozgrywkę w tle.</value></data>
+  <data name="perf.background-apps.Name" xml:space="preserve"><value>Wyłącz aplikacje ze Sklepu w tle</value></data>
+  <data name="perf.background-apps.Description" xml:space="preserve"><value>Aplikacje ze Sklepu nie mogą działać w tle. Nie dotyczy to programów klasycznych.</value></data>
+  <data name="perf.search-indexing.Name" xml:space="preserve"><value>Wyłącz indeksowanie wyszukiwania</value></data>
+  <data name="perf.search-indexing.Description" xml:space="preserve"><value>Zatrzymuje indeksator Windows Search. Wyszukiwanie w menu Start i Eksploratorze plików będzie wolniejsze.</value></data>
+  <data name="bloat.Description" xml:space="preserve"><value>Usuwa {0} dla wszystkich użytkowników. W razie potrzeby zainstaluj ponownie ze sklepu Microsoft Store.</value></data>
+</root>

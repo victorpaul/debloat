@@ -31,7 +31,11 @@ public sealed class ScheduledTaskDisableAction(ICommandRunner runner, TweakState
 
     public void Undo()
     {
-        if (QueryEnabled() is null) return;
+        if (QueryEnabled() is null)
+        {
+            store.RemoveBackup(BackupKey);
+            return;
+        }
         var backup = store.GetBackup(BackupKey) ?? throw new InvalidOperationException("No backup found, task left unchanged.");
         if (backup == WasEnabled) ChangeTask("/Enable");
         store.RemoveBackup(BackupKey);

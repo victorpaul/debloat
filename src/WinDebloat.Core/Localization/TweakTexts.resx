@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="telemetry.policy.Name" xml:space="preserve"><value>Minimum diagnostic data</value></data>
+  <data name="telemetry.policy.Description" xml:space="preserve"><value>Sets the diagnostic data policy to the lowest level and turns off feedback notifications. On Windows Pro, the lowest level that is honored is 'Required'.</value></data>
+  <data name="telemetry.services.Name" xml:space="preserve"><value>Disable telemetry services</value></data>
+  <data name="telemetry.services.Description" xml:space="preserve"><value>Disables the Connected User Experiences and Telemetry service (DiagTrack) and the WAP push message routing service.</value></data>
+  <data name="telemetry.tasks.Name" xml:space="preserve"><value>Disable telemetry scheduled tasks</value></data>
+  <data name="telemetry.tasks.Description" xml:space="preserve"><value>Disables tasks that collect compatibility, usage and disk data and send it to Microsoft.</value></data>
+  <data name="telemetry.advertising-id.Name" xml:space="preserve"><value>Disable advertising ID</value></data>
+  <data name="telemetry.advertising-id.Description" xml:space="preserve"><value>Stops apps from using a per-user advertising ID.</value></data>
+  <data name="telemetry.activity-history.Name" xml:space="preserve"><value>Disable activity history</value></data>
+  <data name="telemetry.activity-history.Description" xml:space="preserve"><value>Stops Windows from collecting and uploading the apps and files you use.</value></data>
+  <data name="telemetry.tailored-experiences.Name" xml:space="preserve"><value>Disable tailored experiences</value></data>
+  <data name="telemetry.tailored-experiences.Description" xml:space="preserve"><value>Stops Microsoft from using diagnostic data for personal tips and ads.</value></data>
+  <data name="telemetry.recall.Name" xml:space="preserve"><value>Disable Recall snapshots</value></data>
+  <data name="telemetry.recall.Description" xml:space="preserve"><value>Stops Windows Recall from saving screenshots of your activity.</value></data>
+  <data name="telemetry.inking-typing.Name" xml:space="preserve"><value>Disable inking and typing data</value></data>
+  <data name="telemetry.inking-typing.Description" xml:space="preserve"><value>Stops Windows from collecting what you type and write by hand, and your contacts, to improve recognition.</value></data>
+  <data name="telemetry.online-speech.Name" xml:space="preserve"><value>Disable online speech recognition</value></data>
+  <data name="telemetry.online-speech.Description" xml:space="preserve"><value>Voice input no longer sends your voice to Microsoft. Voice typing may stop working.</value></data>
+  <data name="telemetry.app-launch-tracking.Name" xml:space="preserve"><value>Disable app launch tracking</value></data>
+  <data name="telemetry.app-launch-tracking.Description" xml:space="preserve"><value>Windows stops tracking which apps you start. The 'Most used' list in Start becomes empty.</value></data>
+  <data name="telemetry.app-compat.Name" xml:space="preserve"><value>Disable application telemetry</value></data>
+  <data name="telemetry.app-compat.Description" xml:space="preserve"><value>Turns off the Application Impact Telemetry agent, which reports how apps are used.</value></data>
+  <data name="telemetry.edge.Name" xml:space="preserve"><value>Disable Edge diagnostic data</value></data>
+  <data name="telemetry.edge.Description" xml:space="preserve"><value>Edge stops sending diagnostic data and browsing data for personal ads. Edge shows 'Managed by your organization'.</value></data>
+  <data name="telemetry.defender-samples.Name" xml:space="preserve"><value>Disable Defender sample submission</value></data>
+  <data name="telemetry.defender-samples.Description" xml:space="preserve"><value>Defender no longer sends your files to Microsoft for analysis. Protection still works.</value></data>
+  <data name="telemetry.powershell.Name" xml:space="preserve"><value>Disable PowerShell 7 telemetry</value></data>
+  <data name="telemetry.powershell.Description" xml:space="preserve"><value>Sets POWERSHELL_TELEMETRY_OPTOUT=1 for all users. Takes effect after sign-out.</value></data>
+  <data name="telemetry.error-reporting.Name" xml:space="preserve"><value>Disable Windows Error Reporting</value></data>
+  <data name="telemetry.error-reporting.Description" xml:space="preserve"><value>Crash reports are no longer sent to Microsoft.</value></data>
+  <data name="ads.auto-install.Name" xml:space="preserve"><value>Stop automatic app installs</value></data>
+  <data name="ads.auto-install.Description" xml:space="preserve"><value>Stops Windows from installing suggested and sponsored apps by itself.</value></data>
+  <data name="ads.tips-suggestions.Name" xml:space="preserve"><value>Disable tips and suggestions</value></data>
+  <data name="ads.tips-suggestions.Description" xml:space="preserve"><value>Turns off tips, the welcome experience, and suggestions in Start and Settings.</value></data>
+  <data name="ads.account-nags.Name" xml:space="preserve"><value>Stop Microsoft account reminders</value></data>
+  <data name="ads.account-nags.Description" xml:space="preserve"><value>Turns off 'Finish setting up your device' and the sign-in reminders in Start and Settings.</value></data>
+  <data name="ads.lock-screen.Name" xml:space="preserve"><value>Disable lock screen ads</value></data>
+  <data name="ads.lock-screen.Description" xml:space="preserve"><value>Turns off Spotlight pictures, fun facts and tips on the lock screen.</value></data>
+  <data name="ads.start-recommendations.Name" xml:space="preserve"><value>Disable Start menu recommendations</value></data>
+  <data name="ads.start-recommendations.Description" xml:space="preserve"><value>Hides recommended apps and websites in the Start menu.</value></data>
+  <data name="ads.web-search.Name" xml:space="preserve"><value>Disable Bing in Start search</value></data>
+  <data name="ads.web-search.Description" xml:space="preserve"><value>Start search shows only local results.</value></data>
+  <data name="ads.widgets.Name" xml:space="preserve"><value>Disable Widgets</value></data>
+  <data name="ads.widgets.Description" xml:space="preserve"><value>Removes the Widgets board and news feed from the taskbar.</value></data>
+  <data name="ads.copilot.Name" xml:space="preserve"><value>Disable Copilot</value></data>
+  <data name="ads.copilot.Description" xml:space="preserve"><value>Turns off Windows Copilot and hides its taskbar button.</value></data>
+  <data name="ads.explorer-sync.Name" xml:space="preserve"><value>Disable File Explorer ads</value></data>
+  <data name="ads.explorer-sync.Description" xml:space="preserve"><value>Hides OneDrive and Microsoft 365 suggestions in File Explorer.</value></data>
+  <data name="ads.onedrive.Name" xml:space="preserve"><value>Disable OneDrive</value></data>
+  <data name="ads.onedrive.Description" xml:space="preserve"><value>Blocks OneDrive sync and its sign-in prompts. Files already in OneDrive stay online.</value></data>
+  <data name="perf.ultimate-power-plan.Name" xml:space="preserve"><value>Ultimate Performance power plan</value></data>
+  <data name="perf.ultimate-power-plan.Description" xml:space="preserve"><value>Creates and activates the Ultimate Performance plan. Uses more power at idle.</value></data>
+  <data name="perf.game-mode.Name" xml:space="preserve"><value>Game Mode on</value></data>
+  <data name="perf.game-mode.Description" xml:space="preserve"><value>Windows gives priority to the game you are playing.</value></data>
+  <data name="perf.gpu-scheduling.Name" xml:space="preserve"><value>Hardware GPU scheduling on</value></data>
+  <data name="perf.gpu-scheduling.Description" xml:space="preserve"><value>Lets the GPU manage its own memory. Needs a restart. Needs a supported GPU and driver.</value></data>
+  <data name="perf.game-dvr.Name" xml:space="preserve"><value>Disable background game recording</value></data>
+  <data name="perf.game-dvr.Description" xml:space="preserve"><value>Turns off Game DVR, which records gameplay in the background.</value></data>
+  <data name="perf.background-apps.Name" xml:space="preserve"><value>Disable background Store apps</value></data>
+  <data name="perf.background-apps.Description" xml:space="preserve"><value>Store apps can't run in the background. Desktop programs are not affected.</value></data>
+  <data name="perf.search-indexing.Name" xml:space="preserve"><value>Disable search indexing</value></data>
+  <data name="perf.search-indexing.Description" xml:space="preserve"><value>Stops the Windows Search indexer. Start and File Explorer search become slower.</value></data>
+  <data name="bloat.Description" xml:space="preserve"><value>Removes {0} for all users. Reinstall from the Microsoft Store if needed.</value></data>
+</root>

@@ -31,17 +31,32 @@ public class TweakCatalogTests : IDisposable
         Assert.All(tweaks, tweak => Assert.NotEmpty(tweak.Actions));
     }
 
-    [Theory]
-    [InlineData("telemetry.inking-typing")]
-    [InlineData("telemetry.online-speech")]
-    [InlineData("telemetry.app-launch-tracking")]
-    [InlineData("telemetry.app-compat")]
-    [InlineData("telemetry.edge")]
-    [InlineData("telemetry.defender-samples")]
-    [InlineData("telemetry.powershell")]
-    [InlineData("telemetry.error-reporting")]
-    public void Catalog_contains_the_telemetry_tweaks(string tweakId)
+    [Fact]
+    public void Catalog_contains_exactly_these_telemetry_tweaks()
     {
-        Assert.Contains(tweaks, tweak => tweak.Id == tweakId && tweak.Group == TweakGroup.Telemetry);
+        string[] expected =
+        [
+            "telemetry.policy", "telemetry.services", "telemetry.tasks", "telemetry.advertising-id",
+            "telemetry.activity-history", "telemetry.tailored-experiences", "telemetry.recall", "telemetry.inking-typing",
+            "telemetry.online-speech", "telemetry.app-launch-tracking", "telemetry.app-compat", "telemetry.edge",
+            "telemetry.defender-samples", "telemetry.powershell", "telemetry.error-reporting",
+        ];
+
+        var actual = tweaks.Where(tweak => tweak.Group == TweakGroup.Telemetry).Select(tweak => tweak.Id);
+
+        Assert.Equal(expected.Order(), actual.Order());
+    }
+
+    [Fact]
+    public void Tweak_names_and_descriptions_follow_the_display_language()
+    {
+        var englishName = tweaks.Single(tweak => tweak.Id == "telemetry.policy").Name;
+        using var language = new DisplayLanguage("uk-UA");
+        var runner = new FakeCommandRunner();
+
+        var ukrainian = TweakCatalog.Create(new FakeRegistry(), runner, new TweakStateStore(folder.File("uk.json")), new AppxPackageInventory(runner));
+
+        Assert.NotEqual(englishName, ukrainian.Single(tweak => tweak.Id == "telemetry.policy").Name);
+        Assert.Contains("Clipchamp.Clipchamp", ukrainian.Single(tweak => tweak.Id == "bloat.Clipchamp.Clipchamp").Description);
     }
 }
