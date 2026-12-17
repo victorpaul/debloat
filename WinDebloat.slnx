@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WinDebloat.Core/WinDebloat.Core.csproj" />
+    <Project Path="src/WinDebloat/WinDebloat.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WinDebloat.Tests/WinDebloat.Tests.csproj" />
+  </Folder>
+</Solution>
